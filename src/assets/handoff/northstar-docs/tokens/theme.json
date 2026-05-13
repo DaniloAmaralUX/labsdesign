@@ -1,0 +1,14 @@
+{
+  "name": "Northstar Docs",
+  "mode": "light",
+  "radius": 16,
+  "colors": {
+    "background": "oklch(0.985 0.003 250)",
+    "foreground": "oklch(0.22 0.015 255)",
+    "primary": "oklch(0.51 0.12 240)",
+    "primaryForeground": "oklch(0.99 0.003 250)",
+    "accent": "oklch(0.95 0.01 240)",
+    "muted": "oklch(0.965 0.005 250)",
+    "border": "oklch(0.9 0.005 250)"
+  }
+}

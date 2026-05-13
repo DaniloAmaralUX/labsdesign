@@ -1,0 +1,21 @@
+{
+  "name": "Seleção de Projeto para Handoff Técnico",
+  "short_name": "Labs Design",
+  "description": "Escolha o projeto, selecione as ações de handoff e baixe o ZIP final com tokens, blocos e código.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "/favicon/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

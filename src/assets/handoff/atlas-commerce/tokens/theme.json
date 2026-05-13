@@ -1,0 +1,14 @@
+{
+  "name": "Atlas Commerce",
+  "mode": "light",
+  "radius": 18,
+  "colors": {
+    "background": "oklch(0.99 0.01 95)",
+    "foreground": "oklch(0.19 0.02 250)",
+    "primary": "oklch(0.61 0.16 45)",
+    "primaryForeground": "oklch(0.99 0.01 95)",
+    "accent": "oklch(0.96 0.03 85)",
+    "muted": "oklch(0.96 0.01 250)",
+    "border": "oklch(0.9 0.01 250)"
+  }
+}
